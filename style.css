@@ -78,7 +78,7 @@ h2 {
 
 /* HERO SECTION */
 .hero-section {
-  background: url('image/mgl.jpg') no-repeat center center/cover;
+  background: url('mgl.jpg') no-repeat center center/cover;
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -252,3 +252,4 @@ h2 {
     max-width: 400px;
   }
 }
+
